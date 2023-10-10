@@ -1,0 +1,4 @@
+Welcome to the EPassportNFCReader wiki!
+
+## Parsing MRZ
+[ultimateMRZ](https://www.doubango.org/SDKs/mrz/docs/index.html) has different parsing logic compated to [this](https://github.com/aleksas/EPassportNFCReader/blob/master/app/src/main/java/com/alimert/passportreader/mlkit/text/TextRecognitionProcessor.java#L44-L56)
